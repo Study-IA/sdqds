@@ -1,0 +1,7 @@
+{
+  "name": "StudyMind AI Tutor",
+  "description": "Un tuteur scolaire IA professionnel conçu pour accompagner les élèves du collège à l'université avec des explications personnalisées, des exercices adaptés et un coaching motivationnel.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
